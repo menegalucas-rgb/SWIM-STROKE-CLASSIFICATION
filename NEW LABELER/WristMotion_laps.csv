@@ -1,0 +1,9 @@
+rep,length,stroke,transition_start_s,stroke_start_s,end_s,review_note,lap_time_s,distance_yd
+1,1,freestyle,0.0,1.0045411586761477,20.438839435577393,estimated turn before length 5; estimated turn before length 6,20.438839435577393,25
+1,2,freestyle,20.438839435577393,23.050007820129395,39.344889640808105,estimated turn before length 5; estimated turn before length 6,18.906050205230713,25
+1,3,freestyle,39.344889640808105,41.14878797531128,59.14792799949647,estimated turn before length 5; estimated turn before length 6,19.80303835868836,25
+1,4,freestyle,59.14792799949647,61.82886266708374,81.79297327548265,estimated turn before length 5; estimated turn before length 6,22.645045275986185,25
+1,5,backstroke,81.79297327548265,88.08817577809096,102.77698161751032,estimated turn before length 5; estimated turn before length 6,20.984008342027664,25
+1,6,backstroke,102.77698161751032,109.07218412011862,122.10496520996094,estimated turn before length 5; estimated turn before length 6,19.32798359245062,25
+1,7,backstroke,122.10496520996094,126.29079341888428,146.0040500164032,estimated turn before length 5; estimated turn before length 6,23.89908480644226,25
+1,8,backstroke,146.0040500164032,149.22315311431885,168.87660789489746,estimated turn before length 5; estimated turn before length 6,22.872557878494263,25
